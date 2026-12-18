@@ -1,0 +1,13 @@
+Namespace;
+
+class Signup{
+ public void SignUp(string username,string password){
+		if(name==username && pwd==password){
+				Console.WriteLine("Login successful.."):
+			}
+		else{
+			Console.WriteLine("Login successful.."):
+
+		}
+	}
+}
